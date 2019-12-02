@@ -5,7 +5,7 @@ Comment: Some web-servers only allow a limited selection of file types; in this 
 
 Every abc file should begin with the string %abc. An optional version number may follow on the same line, e.g.
 
-`%abc-2.1`
+**`%abc-2.1`** - _**Заглавие файла стандарта ABC. Рекомендую интегрировать проверку файла на соответствие стандарту.**_
 
 Version numbers of 2.1 or higher indicate that the abc file is to be interpreted strictly according to the corresponding abc standard; if the version number is missing, the file will be treated under loose interpretation. The version field may also be used to indicate abc versions for individual tunes.
 
